@@ -58,7 +58,28 @@
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">first</td>
+<td align="left">max</td>
+<td align="left">string</td>
+<td align="left">true</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">min</td>
+<td align="left">string</td>
+<td align="left">true</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">last</td>
+<td align="left">string</td>
+<td align="left">true</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">volume</td>
 <td align="left">string</td>
 <td align="left">true</td>
 <td align="left"></td>
