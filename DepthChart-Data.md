@@ -44,17 +44,24 @@
 </thead>
 <tbody>
 <tr>
-<td align="left">token</td>
+<td align="left">created Date</td>
 <td align="left">String</td>
 <td align="left">true</td>
 <td align="left"></td>
 <td align="left"></td>
 </tr>
 <tr>
-<td align="left">pair</td>
+<td align="left">first</td>
 <td align="left">string</td>
 <td align="left">true</td>
-<td align="left">BTC/USD</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">first</td>
+<td align="left">string</td>
+<td align="left">true</td>
+<td align="left"></td>
 <td align="left"></td>
 </tr>
 </tbody>
