@@ -17,7 +17,7 @@
 <tbody>
 <tr>
 <td align="left">token</td>
-<td align="left">number</td>
+<td align="left">String</td>
 <td align="left">true</td>
 <td align="left"></td>
 <td align="left"></td>
