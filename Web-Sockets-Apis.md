@@ -1,7 +1,7 @@
 # Web Sockets
 **Pay Load**
 
-Request:
+**Request**:
 ```
 MethodName: subscribeRoom
 Parameter: {"pair":"BTC/USD"}
@@ -85,4 +85,25 @@ Parameter: {"pair":"BTC/USD"}
    }
 ]
 ```
+**When new Order Place in system**:
+**Response:**
+```
+ "statRecordsByPair",
+   { 
+      "sellOrdersSummary":[ 
+
+      ],
+      "buyOrdersSummary":[ 
+         [ 
+            "7432.09103",
+            0.19712974
+         ],
+         [ 
+            "7432.2056",
+            0.22572029
+         ]
+      ], "pair":"BTC/USD"
+  }
+```
+
 
