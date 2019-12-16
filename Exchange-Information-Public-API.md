@@ -60,6 +60,39 @@ Example: https://api.cashfinex.com/api/trades/latestTrades?pair=BUX/EUR&limit=10
         },
 ```
 
+### Recent orders list
+```
+GET https://api.cashfinex.com/api/orders/getLatestOrders
+```
+Get recent orders (up to last 500).
+
+**Parameters:**
+
+Name | Type | Mandatory | Description
+------------ | ------------ | ------------ | ------------
+pair | STRING | NO |
+limit | INT | NO | Default 1; max 500.
+
+**Response:**
+```javascript
+Example: https://api.cashfinex.com/api/orders/getLatestOrders?pair=BUX/EUR&limit=1
+
+  [
+    {
+      "_id":"5df579fdd6dc3326249a7345",
+      "orderId":"1002615547",
+      "type":"BUY",
+      "pair":"BUX/EUR",
+      "orderType":"Limit",
+      "created":1576368637854,
+      "amount":158.5207,
+      "price":1.76016,
+      "totalAmount":279.0218,
+      "totalAmountWithFee":279.71935
+    }
+ ]
+```
+
 ### order book
 ```
 GET https://api.cashfinex.com/api/orders/getBidsAndAsks?pair=BTC/USD
