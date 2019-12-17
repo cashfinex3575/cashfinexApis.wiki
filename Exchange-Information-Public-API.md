@@ -49,15 +49,13 @@ limit | INT | NO | Default 100; max 500.
 Example: https://api.cashfinex.com/api/trades/latestTrades?pair=BUX/EUR&limit=100
 
   "trades": [
-        {
-            "amount": 6,
-            "price": 3,
-            "totalAmount": 18,
-            "type": "Trade",
-            "created": "2018-11-06T09:39:20.923Z",
-            "active": true,
-            "pair": "BUX/EUR"
-        },
+               { "_id":"5be093197899d27ea51d77e5",   //TradeId
+                 "amount":2e-8,
+                 "price":0.28,
+                 "totalAmount":5.6000000000000005e-9,
+                 "type":"Trade",
+                 "created":"2018-06-10T10:21:36.587Z",
+                 "pair":"BUX/EUR"},...],"pagination":{"limit":2}},
 ```
 
 ### Recent orders list
